@@ -1,3 +1,10 @@
+# PROJE HAKKINDA 
+
+
+React kullanarak kişi rehberi uygulaması geliştirdim. Axios ve TanStack Query ile API üzerinden kişi verilerini görüntüleme, yeni kişi ekleme ve kişi silme işlemlerini gerçekleştirdim. Form doğrulaması için React Hook Form kullandım.
+
+
+
 # Fihrist
 
 Şirket içi iletişim bilgi bankası olarak kullandığınız `Fihrist` uygulamasında UX (kullanıcı deneyimi) açısından 2 sorun fark edildi:
